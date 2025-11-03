@@ -1,25 +1,25 @@
-# Free eCommerce Template for Next.js - NextMerce
+# ReUse — Plataforma de trocas e compras sustentáveis  
 
-The free Next.js eCommerce template is a lite version of the NextMerce Next.js eCommerce boilerplate, designed to streamline the launch and management of your online store.
+✨ **ReUse** é uma plataforma que incentiva o consumo consciente e a economia circular, permitindo que pessoas troquem, comprem e vendam produtos de forma segura e sustentável.
 
-![NextMerce](https://github.com/user-attachments/assets/57155689-a756-4222-8af7-134e556acae2)
+🔗 **Acesse o projeto online:**  
+👉 [https://re-use-web-sigma.vercel.app/](https://re-use-web-sigma.vercel.app/)
 
+---
 
-While NextMerce Pro features advanced functionalities, seamless integration, and customizable options, providing all the essential tools needed to build and expand your business, the lite version offers a basic Next.js template specifically crafted for eCommerce websites. Both versions ensure superior performance and flexibility, all powered by Next.js.
+##  Tecnologias utilizadas
 
-### NextMerce Free VS NextMerce Pro
+- [Next.js 15](https://nextjs.org/) — framework React moderno  
+- [React 19](https://react.dev/) — biblioteca base do projeto  
+- [TypeScript](https://www.typescriptlang.org/) — tipagem estática  
+- [Tailwind CSS](https://tailwindcss.com/) — estilização com utilitários  
+- [Redux Toolkit](https://redux-toolkit.js.org/) — gerenciamento de estado global  
+- [Swiper](https://swiperjs.com/) — carrossel moderno e responsivo  
+- [Vercel](https://vercel.com/) — hospedagem e deploy automático  
 
-| ✨ Features                         | 🎁 NextMerce Free                 | 🔥 NextMerce Pro                        |
-|----------------------------------|--------------------------------|--------------------------------------|
-| Next.js Pages                    | Static                         | Dynamic Boilerplate Template         |
-| Components                       | Limited                        | All According to Demo                |
-| eCommerce Functionality          | Included                       | Included                             |
-| Integrations (DB, Auth, etc.)    | Not Included                   | Included                             |
-| Community Support                | Included                       | Included                             |
-| Premium Email Support            | Not Included                   | Included                             |
-| Lifetime Free Updates            | Included                       | Included                             |
+---
 
+## Sobre o projeto
 
-#### [🚀 Live Demo](https://demo.nextmerce.com/)
-
-#### [🌐 Visit Website](https://nextmerce.com/)
+O **ReUse** nasceu como um projeto acadêmico com o objetivo de repensar o consumo e propor uma solução tecnológica sustentável.  
+A plataforma permite que usuários publiquem produtos, encontrem itens disponíveis para troca e participem de um sistema de economia colaborativa.
